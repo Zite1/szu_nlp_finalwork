@@ -1,0 +1,92 @@
+{
+  "accuracy": 0.6688311688311688,
+  "macro_precision": 0.5640743662231332,
+  "macro_recall": 0.5709382619738429,
+  "macro_f1": 0.5592031425364759,
+  "per_class": {
+    "Clear Reply": {
+      "precision": 0.5094339622641509,
+      "recall": 0.34177215189873417,
+      "f1": 0.4090909090909091,
+      "support": 79
+    },
+    "Ambivalent": {
+      "precision": 0.7345132743362832,
+      "recall": 0.8058252427184466,
+      "f1": 0.7685185185185185,
+      "support": 206
+    },
+    "Clear Non-Reply": {
+      "precision": 0.4482758620689655,
+      "recall": 0.5652173913043478,
+      "f1": 0.5,
+      "support": 23
+    }
+  },
+  "confusion_matrix": [
+    [
+      27,
+      50,
+      2
+    ],
+    [
+      26,
+      166,
+      14
+    ],
+    [
+      0,
+      10,
+      13
+    ]
+  ],
+  "configuration": {
+    "paper": "Thomas et al., Findings of EMNLP 2024",
+    "model": "FacebookAI/roberta-base",
+    "training_samples_total": 3448,
+    "training_samples_nontruncated": 2463,
+    "test_samples": 308,
+    "max_length": 512,
+    "batch_size": 2,
+    "gradient_accumulation": 8,
+    "effective_batch_size": 16,
+    "epochs": 5,
+    "learning_rate": 1e-05,
+    "scheduler": "constant",
+    "seed": 42,
+    "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "runtime_seconds": 291.82408469999973,
+    "training_log": [
+      {
+        "epoch": 1,
+        "mean_train_loss": 0.9626090309836648,
+        "elapsed_seconds": 76.25675199999932,
+        "peak_vram_gb": 2.5021281242370605
+      },
+      {
+        "epoch": 2,
+        "mean_train_loss": 0.8912954454298143,
+        "elapsed_seconds": 127.97838059999958,
+        "peak_vram_gb": 2.5071964263916016
+      },
+      {
+        "epoch": 3,
+        "mean_train_loss": 0.7295152738496855,
+        "elapsed_seconds": 181.0284501999995,
+        "peak_vram_gb": 2.508310317993164
+      },
+      {
+        "epoch": 4,
+        "mean_train_loss": 0.6220897699331308,
+        "elapsed_seconds": 233.7222825000008,
+        "peak_vram_gb": 2.5111351013183594
+      },
+      {
+        "epoch": 5,
+        "mean_train_loss": 0.5040308531228598,
+        "elapsed_seconds": 286.33108209999955,
+        "peak_vram_gb": 2.5111351013183594
+      }
+    ]
+  }
+}
