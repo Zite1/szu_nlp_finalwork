@@ -26,5 +26,6 @@ $env:ROBERTA_BASE_PATH='路径\roberta-base'
 ```
 
 固定随机种子为 13、42、77（RoBERTa 为 42）。完整数据文件未上传，可根据仓库根目录的 `DATA_CHECKSUMS.sha256` 从官方数据源重新下载并核验。
+模型也未上传，过大的文件上传不了。
 
 若 Hugging Face 官方地址不可访问，可运行 `download_data.py --endpoint https://hf-mirror.com`。
