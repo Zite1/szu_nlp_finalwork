@@ -25,6 +25,6 @@ $env:ROBERTA_BASE_PATH='路径\roberta-base'
 .\.venv\Scripts\python.exe .\src\train_roberta.py
 ```
 
-固定随机种子为 13、42、77（RoBERTa 为 42）。完整数据文件不提交到 GitHub，可根据仓库根目录的 `DATA_CHECKSUMS.sha256` 从官方数据源重新下载并核验。
+固定随机种子为 13、42、77（RoBERTa 为 42）。完整数据文件未上传，可根据仓库根目录的 `DATA_CHECKSUMS.sha256` 从官方数据源重新下载并核验。
 
 若 Hugging Face 官方地址不可访问，可运行 `download_data.py --endpoint https://hf-mirror.com`。
